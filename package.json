@@ -7,7 +7,7 @@
         "merge": "tsx src/merge.ts"
     },
     "dependencies": {
-        "@hono/node-server": "^1.14.0",
+        "@hono/node-server": "^2.1.11",
         "hono": "^4.7.0",
         "selenium-webdriver": "^4.48.0",
         "typed-emitter": "^2.1.0",
